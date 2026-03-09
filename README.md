@@ -1,70 +1,77 @@
-# Getting Started with Create React App
+# TP 1 : Création d'une application React simple (Composants et Props)
+Introduction
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Dans ce TP, j’ai réalisé une application simple avec React afin de comprendre le fonctionnement des composants et des props. L’objectif était de créer plusieurs composants réutilisables et de les utiliser dans une application principale.
 
-## Available Scripts
+Création du projet
 
-In the project directory, you can run:
+Pour commencer, j’ai créé un nouveau projet React en utilisant Create React App. J’ai utilisé le terminal pour générer la structure du projet et lancer l’application dans le navigateur.
 
-### `npm start`
+J’ai exécuté les commandes suivantes :
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+npx create-react-app tp-react
+cd tp-react
+npm start
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 225016" src="https://github.com/user-attachments/assets/34bcedb4-667b-4e97-a67a-358d452144d5" />
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 225048" src="https://github.com/user-attachments/assets/9a33535e-47ef-40e3-83ef-2b41f2983e95" />
+<img width="1871" height="311" alt="Capture d&#39;écran 2026-03-08 225120" src="https://github.com/user-attachments/assets/cab1c250-24a6-452b-9d65-ac825322a9a7" />
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 225137" src="https://github.com/user-attachments/assets/a2296a7f-93d6-4932-9bd2-749cdf96430f" />
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 225436" src="https://github.com/user-attachments/assets/0d1f1998-615a-4178-9cde-1a78f8d00da0" />
 
-### `npm test`
+Après cela, l’application s’est ouverte automatiquement dans le navigateur sur l’adresse http://localhost:3000.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 224904" src="https://github.com/user-attachments/assets/a04acdab-2c0e-476b-ba1b-67ed1222ac7e" />
 
-### `npm run build`
+Création des composants
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Ensuite, j’ai créé plusieurs composants dans le dossier src afin de structurer l’application et organiser le code.
+Composant HelloWorld
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+J’ai créé un premier composant appelé HelloWorld qui affiche simplement un message "Hello World". Ce composant m’a permis de comprendre la structure d’un composant React simple.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Composant Greeting
 
-### `npm run eject`
+Après cela, j’ai créé un composant Greeting qui utilise les props pour afficher un message personnalisé avec un prénom. Grâce à ce composant, j’ai appris comment transmettre des données d’un composant parent vers un composant enfant.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Composant Profil
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Ensuite, j’ai développé le composant Profil qui affiche le nom d’un utilisateur et sa photo. Dans ce composant, j’ai utilisé PropTypes afin de vérifier le type des données reçues dans les props.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-08 235840" src="https://github.com/user-attachments/assets/32166187-73d6-487c-bfff-219f429dac1c" />
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Composant Voiture
 
-## Learn More
+J’ai également créé un composant Voiture qui affiche les informations d’une voiture, notamment la marque, le modèle et la couleur. Ce composant est utilisé plusieurs fois dans l’application avec des données différentes.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Composant ListeCourses
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Enfin, j’ai créé un composant ListeCourses qui permet d’afficher une liste d’éléments en utilisant la méthode map() de JavaScript. J’ai utilisé ce composant pour afficher deux listes différentes dans l’application.
 
-### Code Splitting
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-09 001455" src="https://github.com/user-attachments/assets/9cde1c21-0b89-49f9-b8e1-73e636fd928e" />
+<img width="1920" height="1080" alt="Capture d&#39;écran 2026-03-09 001511" src="https://github.com/user-attachments/assets/59e5a3ce-a0a6-47ba-a592-106a0e77a092" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+Structure du projet
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Dans mon projet, les fichiers principaux sont organisés dans le dossier src et les images sont placées dans le dossier public.
 
-### Making a Progressive Web App
+Les composants créés sont :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+HelloWorld.js
 
-### Advanced Configuration
+Greeting.js
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Profil.js
 
-### Deployment
+Voiture.js
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+ListeCourses.js
 
-### `npm run build` fails to minify
+Conclusion
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Grâce à ce TP, j’ai appris à créer et utiliser des composants dans React, à passer des données avec les props et à organiser une application React en plusieurs fichiers. Ce travail m’a permis de mieux comprendre la structure d’une application React simple.
+
+
+
+
